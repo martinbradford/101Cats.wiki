@@ -8,7 +8,7 @@ and these base themes:
 
 "Light", "Dark"
 
-I use the following ::
+I use the following :
 
 `  <Theme>`
     `<BaseTheme>Dark.Cyan</BaseTheme>`
