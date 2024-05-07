@@ -1,0 +1,17 @@
+**101Cats** provides good support for integration with third-party applications including log books and digital mode applications such as WSJT-X. As well as controlling the radio itself, 101Cats also functions as a hub to allow multiple third-party applications to connect to the radio. It implements multiple virtual FTdx101s so that each third-party application thinks it has sole control of the radio and 101Cats takes care of routing commands and responses accordingly so that no two applications will block each other.
+
+101Cats makes use of an external virtual serial port driver application in order to establish the interfaces with the third-party applications. There are several virtual serial port driver applications available including [com0com](https://sourceforge.net/projects/com0com/), [Eltima Virtual Serial Port Driver](https://www.eltima.com/products/vspdxp/) and [Eterlogic VIRTUAL SERIAL PORTS EMULATOR](https://eterlogic.com/Products.VSPE.html). Com0com is probably the most widely used - it is free and works well. The others may have more modern user interfaces, but they cost money and don't seem to have any significant benefit over com0com.
+
+Once you have chosen and installed your virtual serial port framework, you will have to create virtual serial port pairs to support the third-party applications that you wish to connect. Think of each virtual serial port pair as a virtual cable that can connect two applications together. You will need as many virtual serial port pairs as you have third-party applications to connect (actually, this may not be strictly true if you use Omnirig - see below).
+
+I use Com0com and the screenshot below shows my configuration:
+
+![image](https://github.com/martinbradford/101Cats/assets/30900693/2d672cc7-1f7a-4f16-a7a5-1bbb089464a7)
+
+If you are creating multiple port-pairs, it can become difficult to keep track of them. Adopt a numbering scheme which makes it easy to remember the two ends of a port pair - in my example, the port numbers at each end differ by 20. If you are using com0com, you probably don't need to change any of the port parameters from their default settings.
+
+Once you have created the port pairs, you need to configure one end of each of them into 101Cats. You can do this through the configuration dialogue box of 101Cats
+
+![image](https://github.com/martinbradford/101Cats/assets/30900693/45f004a0-5813-4141-b4fb-f4b288d24162)
+
+
