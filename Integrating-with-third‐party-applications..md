@@ -10,8 +10,12 @@ I use Com0com and the screenshot below shows my configuration:
 
 If you are creating multiple port-pairs, it can become difficult to keep track of them. Adopt a numbering scheme which makes it easy to remember the two ends of a port pair - in my example, the port numbers at each end differ by 20. If you are using com0com, you probably don't need to change any of the port parameters from their default settings.
 
-Once you have created the port pairs, you need to configure one end of each of them into 101Cats. You can do this through the configuration dialogue box of 101Cats
+Once you have created the port pairs, you need to configure one end of each of them into 101Cats. You can do this through the configuration dialogue box of 101Cats as shown below. Note that the configuration dialogue box does not currently include functionality to add or remove ports from the configuration. The standard configuration file includes six port entries and you can update these to suit your requirements. If you don't need all six, mark some of them as not enabled. If you need more than six, you'll have to manually edit the **config.xml** file.
 
 ![image](https://github.com/martinbradford/101Cats/assets/30900693/45f004a0-5813-4141-b4fb-f4b288d24162)
+
+Note that each virtual port configured into 101Cats is one end of a virtual serial port pair - the other end will be used by the corresponding application. In my example, port COM48 is configured for WSJT-X. Under my chosen numbering scheme, COM48 is one end of a pair with COM28 - hence the configuration of WSJT-X on my PC is:
+
+![image](https://github.com/martinbradford/101Cats/assets/30900693/1cf67aa1-7972-40fc-adf7-8e2c251267be)
 
 
