@@ -18,4 +18,8 @@ Note that each virtual port configured into 101Cats is one end of a virtual seri
 
 ![image](https://github.com/martinbradford/101Cats/assets/30900693/1cf67aa1-7972-40fc-adf7-8e2c251267be)
 
+You'll need to determine the **Auto Information** setting by trial and error in most cases. Auto Information is a function of the FTdx101 which can be turned on and off by the application - when it is on, the radio sends a continuous stream of status messages to the application, avoiding the need for the application to poll repeatedly for data. 101Cats is able to replicate the Auto Information stream out to each third-party application but doing so unnecessarily will increase the load on your PC, so try disabling it and checking if the application still works. Auto Information is controllable on a per application basis.
 
+## Omnirig
+
+To Be Completed
