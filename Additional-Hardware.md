@@ -8,7 +8,11 @@ The configuration of 101Cats and SDR Console is too complex to describe here - a
 
 ## An external video digitizer.
 
-The FTdx101 has a video output on the back panel which will drive an external monitor to give you a larger display. It works well enough, but represents a significant investment and occupies quite a lot of space in the shack. You can buy a cheap USB video digitizer through Amazon (and other web retail sources) for around $20 which will allow 101Cats to capture the video output from the radio and display it in a movable and realizable window on your PC screen. 101Cats will allow you to tune the radio by pointing into the waterfall display in this window and clicking with your mouse. An example of the display is shown below ::
+The FTdx101 has a video output on the back panel which will drive an external monitor to give you a larger display. It works well enough, but represents a significant investment and occupies quite a lot of space in the shack. You can buy a cheap USB video digitizer through Amazon (and other web retail sources) for around $20 which will allow 101Cats to capture the video output from the radio and display it in a movable and realizable window on your PC screen. 
+![image](https://github.com/martinbradford/101Cats/assets/30900693/5d969778-f67d-49d1-b459-bf219bd7e5b9)
+
+
+101Cats will allow you to tune the radio by pointing into the waterfall display in this window and clicking with your mouse. An example of the display is shown below ::
 
 ![two](https://github.com/martinbradford/101Cats/assets/30900693/f8467b75-4b51-46b2-a9ae-1889939d7220)
 
