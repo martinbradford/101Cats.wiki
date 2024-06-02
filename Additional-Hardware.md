@@ -2,7 +2,7 @@
 
 ## An external SDR
 
-The FTdx101 has good support for an external SDR connected to the Antenna 3 socket configured as an RX Output. 101Cats builds on this by offering functionality to interface to a third-party SDR application running on the same PC so that they cooperate. The author uses an SDRPlay RSP1A receiver with the SDR Console application. 101Cats has also interfaced successfully to the SDRUno application offered by SDRPlay although this has not been tested recently. If you try this and find that it does not work, raise it as an issue and it will be fixed. 
+The FTdx101 has good support for an external SDR connected to one of the RF outputs on the rear panel. 101Cats builds on this by offering functionality to interface to a third-party SDR application running on the same PC so that they cooperate. The author uses an SDRPlay RSP1A receiver with the SDR Console application. 101Cats has also interfaced successfully to the SDRUno application offered by SDRPlay although this has not been tested recently. If you try this and find that it does not work, raise it as an issue and it will be fixed. 
 
 The configuration of 101Cats and SDR Console is too complex to describe here - a separate page will be added to the Wiki shortly. Once it is configured at both ends, the **To SDR** and **From SDR** buttons to the right of the main window become active and will support the synchronization of frequency in either direction. If you enable **Tracking** in SDR Console, then the two applications remain synchronized automatically and you can tune the FTdx101 by clicking in the SDR Console spectrum display.
 
