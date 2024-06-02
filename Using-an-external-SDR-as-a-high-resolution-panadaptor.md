@@ -10,4 +10,20 @@ The issue comes if you want to sometimes use the SDR application as an additiona
 
 In order to resolve this, 101Cats introduces a second interface to an external SDR application - the "SDR Port" that is referenced in the configuration screen. You create another virtual port pair, configure one side of that pair into the SDR Port of 101Cats and the other side into the CAT function of SDR Console or SDR Uno. Once you have done this, the two buttons “To SDR” and “From SDR” that appear on the right hand side of the main screen become active. If the synchronization has been turned off, then these buttons allow you to transfer the tuning in either direction in a controlled manner before re-enabling synchronization.
  
+**Note that there is a configuration setting which specifies which SDR application is being used. Currently, the only options are SDR Uno and SDR Console. This is a recent addition and not included in the configuration dialogue box - it is necessary to edit the configuration file manually in order to change it. See the pages in this Wiki for instructions on how to do this. The relevant configuration item is the "App" setting \:**
 
+`<!--SDRPort - this is the port ID and speed for the port controlling an external SDR to provide high`
+		`resolution panadaptor support. At the moment, only SDRConsole is supported. If you don't use that,`
+		`then delete or comment out this entry.-->`
+
+`<SDRPort enable="true">`
+
+  `<PortName>COM44</PortName>`
+
+  `<PortSpeed>38400</PortSpeed>`
+
+  `<App>SDRUNO</App>`
+
+`</SDRPort>`
+
+Permissible values are **SDRUNO** and **SDRCONSOLE**.
